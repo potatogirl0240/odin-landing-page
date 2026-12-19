@@ -3,6 +3,8 @@ body {
     color: #F9FAF8;
     margin: 0;
     font-size: 18px;
+    display: flex;
+    flex-direction: column  ;
 }
 h1 {
     font-size: 48px;
@@ -173,4 +175,11 @@ ul {
 .cta .sign-up-button {
     border: 5px solid #F9FAF8;
     align-self: center;
+}
+
+.credits {
+    background-color: #1F2937;
+    text-align: center;
+    justify-self: flex-end;
+    padding: 50px;
 }
