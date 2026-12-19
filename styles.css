@@ -1,3 +1,75 @@
 body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #F9FAF8;
+    margin: 0;
+}
+h1 {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    margin: 0;
+}
+.header {
+    background-color: #1F2937;
+    display: flex;
+    flex-flow: column wrap;
+    align-content: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.intro div {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.upper, .lower {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upper {
+    padding: 0 200px;
+}
+
+.lower {
+    align-items: stretch;
+    padding: 120px 200px 140px 200px;
+    gap: 30px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.img-placeholder, .intro {
+    flex: 1
+}
+
+.img-placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: grey;
+}
+
+.sign-up-button {
+    background-color: #3882F6;
+    padding: 8px 28px;
+    border-radius: 12px;
+}
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    justify-items: flex-start;
+    align-items: flex-start;
+    gap: 10px;
 }
